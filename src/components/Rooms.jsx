@@ -85,11 +85,11 @@ function RoomCard({ room, index, onPreview }) {
         <p className="text-[#666] text-[12px] sm:text-[14px] leading-relaxed mb-4">{room.desc}</p>
 
         <div className="flex items-center justify-between">
-          <div>
+          {/* <div>
             <span className="text-[#555] text-[12px] sm:text-[14px]">From </span>
             <span className="text-[#7B2D16] font-bold text-[14px] sm:text-[16px]">{room.price}</span>
             <span className="text-[#999] text-[11px] sm:text-[13px]"> / night</span>
-          </div>
+          </div> */}
           {/* Circle arrow button */}
           <motion.button
             onClick={() => onPreview && onPreview(room)}

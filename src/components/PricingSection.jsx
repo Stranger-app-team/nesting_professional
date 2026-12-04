@@ -162,14 +162,14 @@ export default function PricingSection() {
 
               {/* Bottom Price & CTA */}
               <div className="pt-5 border-t border-[#7B2D16]/10">
-                <div className="flex items-baseline gap-2 mb-5">
+                {/* <div className="flex items-baseline gap-2 mb-5">
                   <span className="text-[26px] lg:text-[30px] font-extrabold text-[#7B2D16]">
                     {plan.price}
                   </span>
                   <span className="text-[12px] font-semibold text-[#666] tracking-wider uppercase">
                     {plan.unit}
                   </span>
-                </div>
+                </div> */}
 
                 {/* Book Now Button */}
                 <motion.button
