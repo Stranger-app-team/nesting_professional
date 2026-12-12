@@ -89,7 +89,7 @@ export default function App() {
         {/* About — white badge */}
         <About />
         {/* Dining — brown */}
-        <Dining />
+        {/* <Dining /> */}
         {/* Rooms & Suites — brown */}
         <Rooms />
         {/* Pricing & Tariff Section */}
