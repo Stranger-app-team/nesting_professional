@@ -4,11 +4,11 @@ import { Maximize2 } from 'lucide-react'
 import ImageWithFallback from './common/ImageWithFallback'
 import Reveal from './common/Reveal'
 import MediaPreviewModal from './common/MediaPreviewModal'
-import acc1 from '../assets/image/acc-1.webp'
-import acc2 from '../assets/image/acc-2.webp'
-import acc3 from '../assets/image/acc-3.webp'
-import acc4 from '../assets/image/acc-4.webp'
-import acc5 from '../assets/image/acc-5.webp'
+import room1 from '../assets/image/rooms/room-1.jpg'
+import room2 from '../assets/image/rooms/room-2.jpg'
+import room3 from '../assets/image/rooms/room-3.jpg'
+import room4 from '../assets/image/rooms/room-4.jpg'
+import room5 from '../assets/image/rooms/room-5.jpg'
 
 const rooms = [
   {
@@ -16,35 +16,35 @@ const rooms = [
     name: 'Deluxe Room',
     desc: 'Comfortable, practical, and perfect for a quick city stay.',
     price: '₹4,500',
-    image: acc1,
+    image: room1,
   },
   {
     id: 'premium',
     name: 'Premium Room',
     desc: 'More space to stretch out after a long day of meetings.',
     price: '₹6,000',
-    image: acc2,
+    image: room2,
   },
   {
     id: 'executive',
     name: 'Executive Suite',
     desc: 'Extra room when your stay calls for a little more.',
     price: '₹8,500',
-    image: acc3,
+    image: room3,
   },
   {
     id: 'studio',
     name: 'Studio Room',
     desc: 'Compact yet fully equipped for the solo traveler.',
     price: '₹3,500',
-    image: acc4,
+    image: room4,
   },
   {
     id: 'family',
     name: 'Family Suite',
     desc: 'Plenty of space for everyone to relax and unwind together.',
     price: '₹10,500',
-    image: acc5,
+    image: room5,
   },
 ]
 
