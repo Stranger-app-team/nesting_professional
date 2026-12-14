@@ -9,42 +9,58 @@ import room2 from '../assets/image/rooms/room-2.jpg'
 import room3 from '../assets/image/rooms/room-3.jpg'
 import room4 from '../assets/image/rooms/room-4.jpg'
 import room5 from '../assets/image/rooms/room-5.jpg'
+import room6 from '../assets/image/rooms/room-6.jpg'
+import room7 from '../assets/image/rooms/room-7.jpg'
 
 const rooms = [
   {
-    id: 'deluxe',
-    name: 'Deluxe Room',
+    id: 'drongo',
+    name: 'Drongo',
     desc: 'Comfortable, practical, and perfect for a quick city stay.',
     price: '₹4,500',
-    image: room1,
+    image: room5,
   },
   {
-    id: 'premium',
-    name: 'Premium Room',
+    id: 'macaw',
+    name: 'Macaw',
     desc: 'More space to stretch out after a long day of meetings.',
     price: '₹6,000',
-    image: room2,
+    image: room4,
   },
   {
-    id: 'executive',
-    name: 'Executive Suite',
+    id: 'kingfisher',
+    name: 'Kingfisher',
     desc: 'Extra room when your stay calls for a little more.',
     price: '₹8,500',
     image: room3,
   },
   {
-    id: 'studio',
-    name: 'Studio Room',
+    id: 'sparrow',
+    name: 'Sparrow',
     desc: 'Compact yet fully equipped for the solo traveler.',
     price: '₹3,500',
-    image: room4,
+    image: room1,
   },
   {
-    id: 'family',
-    name: 'Family Suite',
+    id: 'roller',
+    name: 'Roller',
     desc: 'Plenty of space for everyone to relax and unwind together.',
     price: '₹10,500',
-    image: room5,
+    image: room2,
+  },
+  {
+    id: 'pitta',
+    name: 'Pitta',
+    desc: 'Plenty of space for everyone to relax and unwind together.',
+    price: '₹10,500',
+    image: room7,
+  },
+  {
+    id: 'hummingbird',
+    name: 'Humming Bird',
+    desc: 'Plenty of space for everyone to relax and unwind together.',
+    price: '₹10,500',
+    image: room6,
   },
 ]
 

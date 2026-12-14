@@ -30,6 +30,13 @@ export default function FloatingInquiry() {
     return () => window.removeEventListener('openInquiry', handleOpen)
   }, [])
 
+  const ROOM_MAX_PERSONS = {
+    '1 Room': 2,
+    '2 Rooms': 4,
+    '3 Rooms': 6,
+    '4 Rooms': 8,
+  }
+
   const handleSubmit = (e) => {
     e.preventDefault()
     // Normally you'd send this data to an API, Email service, or WhatsApp
@@ -151,12 +158,20 @@ export default function FloatingInquiry() {
                       <label className="block text-[#1a1a1a] text-sm font-bold mb-1.5">No. of Rooms</label>
                       <select 
                         value={formData.rooms}
-                        onChange={(e) => setFormData({...formData, rooms: e.target.value})}
+                        onChange={(e) => {
+                          const rooms = e.target.value
+                          const max = ROOM_MAX_PERSONS[rooms] || 2
+                          setFormData(prev => ({
+                            ...prev,
+                            rooms,
+                            persons: `${max} Persons`
+                          }))
+                        }}
                         className="w-full bg-[#FAF6F1] border border-[#E5DFD3] rounded-lg px-3 py-2.5 focus:outline-none focus:border-[#7B2D16] transition-colors text-[#1a1a1a]">
                         <option>1 Room</option>
                         <option>2 Rooms</option>
                         <option>3 Rooms</option>
-                        <option>4+ Rooms</option>
+                        <option>4 Rooms</option>
                       </select>
                     </div>
                     <div>
@@ -165,11 +180,9 @@ export default function FloatingInquiry() {
                         value={formData.persons}
                         onChange={(e) => setFormData({...formData, persons: e.target.value})}
                         className="w-full bg-[#FAF6F1] border border-[#E5DFD3] rounded-lg px-3 py-2.5 focus:outline-none focus:border-[#7B2D16] transition-colors text-[#1a1a1a]">
-                        <option>1 Person</option>
-                        <option>2 Persons</option>
-                        <option>3 Persons</option>
-                        <option>4 Persons</option>
-                        <option>5+ Persons</option>
+                        {Array.from({ length: ROOM_MAX_PERSONS[formData.rooms] || 2 }, (_, i) => i + 1).map((n) => (
+                          <option key={n}>{n === 1 ? '1 Person' : `${n} Persons`}</option>
+                        ))}
                       </select>
                     </div>
                   </div>
