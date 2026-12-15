@@ -93,7 +93,7 @@ export default function PricingSection() {
             <div className="flex items-center justify-center gap-3 mb-2.5">
               <div className="w-10 h-[1px] bg-[#7B2D16]/30"></div>
               <p className="text-[12px] font-bold tracking-[0.22em] text-[#7B2D16] uppercase">
-                EXPLORE YOUR Next
+                EXPLORE YOUR Nest
               </p>
               <div className="w-10 h-[1px] bg-[#7B2D16]/30"></div>
             </div>
@@ -101,7 +101,7 @@ export default function PricingSection() {
 
           <Reveal delay={0.06}>
             <h2 className="font-display text-[26px] lg:text-[32px] font-normal text-[#1a1a1a]">
-              Find Your Perfect Next
+              Find Our Perfect Nest
             </h2>
           </Reveal>
 

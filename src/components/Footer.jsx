@@ -84,7 +84,7 @@ export default function Footer() {
               {[
                 { name: 'Home', href: '#top' },
                 { name: 'About Us', href: '#about' },
-                { name: 'Rooms & Suites', href: '#rooms' },
+                { name: 'Rooms', href: '#rooms' },
                 { name: 'Amenities', href: '#amenities' },
                 { name: 'Gallery', href: '#gallery' },
                 { name: 'Location', href: '#location' },
