@@ -93,7 +93,7 @@ export default function PricingSection() {
             <div className="flex items-center justify-center gap-3 mb-2.5">
               <div className="w-10 h-[1px] bg-[#7B2D16]/30"></div>
               <p className="text-[12px] font-bold tracking-[0.22em] text-[#7B2D16] uppercase">
-                Room Tariff & Packages
+                EXPLORE YOUR STAY
               </p>
               <div className="w-10 h-[1px] bg-[#7B2D16]/30"></div>
             </div>
@@ -101,13 +101,13 @@ export default function PricingSection() {
 
           <Reveal delay={0.06}>
             <h2 className="font-display text-[26px] lg:text-[32px] font-normal text-[#1a1a1a]">
-              Simple & Transparent Pricing
+              Find Your Perfect Stay
             </h2>
           </Reveal>
 
           <Reveal delay={0.12}>
             <p className="text-[#666] text-[13px] sm:text-[14px] max-w-[720px] mx-auto leading-relaxed mt-2">
-              All-inclusive rates crafted for business travelers, IT professionals, students, and guests seeking comfortable stays in Balewadi, Pune.
+              Crafted for business travelers, IT professionals, students, and guests seeking comfortable stays in Balewadi, Pune.
             </p>
           </Reveal>
         </div>

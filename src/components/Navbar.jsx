@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Home, BedDouble, Leaf, Utensils, User, Image as ImageIcon, Tag, Mail } from 'lucide-react'
 
 import mainLogo from '../assets/logo/001-CHIDIYA GHAR LOGO final.webp'
+import mobileLogo from '../assets/logo/mobile-logo.png'
 
 const navLinks = [
   { label: 'Home', href: '#top', icon: Home },
@@ -52,12 +53,12 @@ export default function Navbar() {
       {/* ---------------- MOBILE HEADER (lg:hidden) ---------------- */}
       <header className={`lg:hidden fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-white/95 backdrop-blur-md shadow-sm border-b border-[#7B2D16]/10' : 'bg-white/50 backdrop-blur-sm'}`}>
         <div className="px-4 py-2 flex items-center justify-between gap-4">
-          <a href="#top" className="flex items-center shrink-0">
+          <a href="#top" className="flex items-center shrink-0 overflow-hidden">
             <motion.img
-              src={mainLogo}
+              src={mobileLogo}
               alt="Chidiya Ghar Logo"
-              className="h-8 md:h-10 w-auto object-contain brightness-0"
-              whileHover={{ scale: 1.05 }}
+              className="h-9 md:h-11 w-auto object-contain scale-[1.35]"
+              whileHover={{ scale: 1.4 }}
             />
           </a>
 
