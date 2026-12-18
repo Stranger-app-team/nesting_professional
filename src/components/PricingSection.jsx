@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import Reveal from './common/Reveal'
+import balconyBedIcon from '../assets/svg/icon.svg - 2026-12-18T102148.240.svg'
 
 // Bed Icon matching brand stroke color
 const BedSparkleIcon = () => (
@@ -42,7 +43,7 @@ const CrossIcon = () => (
 const PRICING_PLANS = [
   {
     id: 'standard',
-    title: 'Standard Room',
+    title: 'Delux Nest',
     price: '₹ 2,599',
     unit: '/Night',
     isPopular: false,
@@ -57,7 +58,7 @@ const PRICING_PLANS = [
   },
   {
     id: 'balcony',
-    title: 'Standard Room with Balcony',
+    title: 'Delux Nest with Balcony',
     price: '₹ 2,799',
     unit: '/Night',
     isPopular: true,
@@ -140,7 +141,11 @@ export default function PricingSection() {
 
               <div>
                 {/* Icon */}
-                <BedSparkleIcon />
+                {plan.id === 'balcony' ? (
+                  <img src={balconyBedIcon} alt={plan.title} className="w-14 h-14 object-contain mb-4" />
+                ) : (
+                  <BedSparkleIcon />
+                )}
 
                 {/* Title */}
                 <h3 className="font-bold text-[#7B2D16] text-[20px] lg:text-[22px] mb-6 leading-tight">
